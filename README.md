@@ -1,6 +1,6 @@
 <div align="center">
   <img src="assets/ActiQuest%20Logo%20(1).png" alt="ActiQuest Logo" width="160" />
-  <h1>⚡ ActiQuest: Campus Fitness & Active Learning Quest System</h1>
+  <h1>⚡ ActiQuest: QR-based Campus Fitness & Active Learning Quest System</h1>
 </div>
 
 [![Platform](https://img.shields.io/badge/Platform-Android-3DDC84?style=flat&logo=android)](https://android.com)

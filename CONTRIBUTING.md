@@ -1,6 +1,6 @@
 # Contributing to ActiQuest
 
-Thank you for your interest in contributing to ActiQuest! ActiQuest is an open-source, gamified campus fitness and verification platform for universities, built natively in Kotlin and Jetpack Compose.
+Thank you for your interest in contributing to ActiQuest! ActiQuest is an open-source, QR-based, gamified campus fitness and verification platform for universities, built natively in Kotlin and Jetpack Compose.
 
 ---
 

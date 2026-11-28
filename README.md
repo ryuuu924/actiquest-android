@@ -372,7 +372,7 @@ Generate and print QR codes containing the `questCode` text (e.g. `QQ-SIDEGATE`)
 ### 4. Deploy Cloud Firestore Security Rules
 1. Open Firebase Console → **Firestore Database** → **Rules**.
 2. Back up the published rules, then replace them with the complete contents of [`firestore.rules`](firestore.rules). Do not use a permissive sample ruleset.
-3. Before publishing, add every approved tester—including existing users who should retain access—to the `approved_testers` collection. Use each lowercase email as the document ID, with `approved: true` and `active: true`. Remove the document or set either field to `false` to revoke access. The administrator accounts configured in the rules remain exempt.
+3. Before publishing, add every approved tester, including existing users who should retain access, to the `approved_testers` collection. Use each lowercase email as the document ID, with `approved: true` and `active: true`. Remove the document or set either field to `false` to revoke access. The administrator accounts configured in the rules remain exempt.
 4. Publish the rules. New student profiles and app data require beta approval; email/password accounts must also complete the existing email-verification flow before using app data.
 5. No bulk timestamp migration is needed. The app reads each existing `submittedAt` and attributes activity to that date; `reviewedAt` remains the review event time.
 6. Deploy `web-portal` with Firebase Admin credentials and configure `APPROVED_BETA_TESTERS_EMAILS` if you also want an environment-based allowlist. Android uses the portal's `/api/check-beta-access` before signup; Firestore rules remain the enforcement layer if a client bypasses this check.

@@ -11,7 +11,7 @@
 [![Storage](https://img.shields.io/badge/Storage-Supabase%20%2F%20Firebase-3ECF8E?style=flat&logo=supabase)](https://supabase.com)
 [![License](https://img.shields.io/badge/License-MIT-00B0FF?style=flat)](LICENSE)
 
-> **ActiQuest** is an open-source, QR-based, gamified campus wellness and active learning platform designed for universities, colleges, and school physical education campaigns. It transforms daily campus walking and study breaks into interactive fitness quests, motivating students through landmark QR discoveries, motion proofs, verified point rewards, and inter-class leaderboard battles.
+> **ActiQuest** is an open-source, QR-based, gamified campus wellness and active learning platform designed for universities, colleges, and school physical education campaigns. It transforms daily campus walking and class breaks into interactive fitness quests, motivating students through landmark QR discoveries, motion proofs, verified point rewards, and inter-class leaderboard battles.
 
 ---
 
